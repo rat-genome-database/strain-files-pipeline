@@ -1,3 +1,6 @@
+Oct 20, 2026
+  migrated to postgres; updated dependencies
+
 Jun 30, 2026
   removed unused dependencies (commons-net, httpclient, commons-collections4); simplified date handling; updated dependencies
 
