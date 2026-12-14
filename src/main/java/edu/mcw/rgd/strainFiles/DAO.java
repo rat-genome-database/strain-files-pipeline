@@ -6,14 +6,14 @@ import edu.mcw.rgd.datamodel.StrainFiles;
 import java.util.List;
 
 public class DAO {
-    StrainDAO sdao =new StrainDAO();
 
-    public DAO() {}
+    private final StrainDAO sdao = new StrainDAO();
 
-    public String getConnection(){  return sdao.getConnectionInfo(); }
-
-    public List<StrainFiles> getStrainFiles() throws Exception{
-        return sdao.getStrainFiles();
+    public String getConnectionInfo() {
+        return sdao.getConnectionInfo();
     }
 
+    public List<StrainFiles> getStrainFiles() throws Exception {
+        return sdao.getStrainFiles();
+    }
 }

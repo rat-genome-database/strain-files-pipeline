@@ -17,5 +17,10 @@ cd $APPDIR
 java -Dspring.config=$APPDIR/../properties/default_db2.xml \
     -Dlog4j.configurationFile=file://$APPDIR/properties/log4j2.xml \
     -jar lib/$APPNAME.jar "$@" > run.log 2>&1
+STATUS=$?
 
-mailx -s "[$SERVER] Strain Files Pipeline Run" $EMAILLIST < $APPDIR/logs/summary.log
+if [ $STATUS -eq 0 ]; then
+  mailx -s "[$SERVER] Strain Files Pipeline OK" $EMAILLIST < $APPDIR/logs/summary.log
+else
+  mailx -s "[$SERVER] Strain Files Pipeline FAILED (exit code $STATUS)" $EMAILLIST < $APPDIR/logs/summary.log
+fi

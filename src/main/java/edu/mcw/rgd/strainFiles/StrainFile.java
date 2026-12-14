@@ -21,7 +21,7 @@ public class StrainFile {
         String strainPage = getStrainPageProd();
 
         logger.info(getVersion());
-        logger.info("   "+dao.getConnection());
+        logger.info("   "+dao.getConnectionInfo());
         logger.info("   -- Strain File Pipeline Start --  \n");
         LocalDate lastWeek = LocalDate.now().minusWeeks(1);
         List<StrainFiles> curFiles = dao.getStrainFiles();

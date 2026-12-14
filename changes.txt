@@ -1,3 +1,6 @@
+Dec 14, 2026
+  failures are logged with a final OK/FAILED status, also shown in the email subject; DAO cleanup; updated dependencies
+
 Jun 30, 2026
   removed unused dependencies (commons-net, httpclient, commons-collections4); simplified date handling; updated dependencies
 
